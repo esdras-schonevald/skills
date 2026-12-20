@@ -21,7 +21,21 @@ Each skill lives in its own directory with a `SKILL.md` file:
 │   └── SKILL.md
 ├── minimal-fix/
 │   └── SKILL.md
-└── skill-authoring-guardrails/
+├── skill-authoring-guardrails/
+│   └── SKILL.md
+├── validate-early/
+│   └── SKILL.md
+├── validate-early-context/
+│   └── SKILL.md
+├── validate-early-contract/
+│   └── SKILL.md
+├── validate-early-domain/
+│   └── SKILL.md
+├── validate-early-gate/
+│   └── SKILL.md
+├── validate-early-prototype/
+│   └── SKILL.md
+└── validate-early-scenarios/
     └── SKILL.md
 ```
 
@@ -46,6 +60,13 @@ Instructions for applying this skill.
 | `confirm-before-implementation` | Present a plan and get confirmation before changing state. |
 | `minimal-fix` | Fix bugs with the smallest acceptable change and avoid unrelated churn. |
 | `skill-authoring-guardrails` | Author and review `SKILL.md` files without unnecessary or premature skills. |
+| `validate-early` | Orchestrate pre-implementation product validation and block production code until the validation gate is approved. |
+| `validate-early-context` | Capture problem, users, scope, constraints, and success metrics for a new demand. |
+| `validate-early-domain` | Make domain terms, entities, rules, invariants, and exceptions explicit with concrete examples. |
+| `validate-early-scenarios` | Turn domain rules into end-to-end happy-path, edge, permission, and failure scenarios. |
+| `validate-early-contract` | Define the behavior contract as the source of truth before implementation. |
+| `validate-early-prototype` | Demonstrate intended and error behavior with a non-production behavioral prototype. |
+| `validate-early-gate` | Record the explicit go/no-go validation decision before implementation starts. |
 
 ## Using this repository
 
